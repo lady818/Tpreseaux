@@ -18,7 +18,7 @@ Sokhna Salimata Ogo Seck
 Rendu le 25 /11/2026
 
 
-![Capture de la page 1, image 1](images/page-01-capture-01.png)
+![Capture d’écran](images/page-01-capture-01.png)
 
 SSH
 
@@ -53,9 +53,9 @@ connexions
 Depuis la machine cliente, on vérifie d'abord la connectivité réseau avec le serveur :
 
 
-![Capture de la page 3, image 1](images/page-03-capture-01.png)
-![Capture de la page 3, image 2](images/page-03-capture-02.png)
-![Capture de la page 3, image 3](images/page-03-capture-03.png)
+![Capture d’écran](images/page-03-capture-01.png)
+![Capture d’écran](images/page-03-capture-02.png)
+![Capture d’écran](images/page-03-capture-03.png)
 
 On se connecte ensuite avec la commande :
 
@@ -72,9 +72,9 @@ serveur et demande de la confirmer ensuite elle est enregistrée dans ~/.ssh/kno
 protège contre les attaques de type “homme du milieu” lors des connexions suivantes.
 
 
-![Capture de la page 4, image 1](images/page-04-capture-01.png)
-![Capture de la page 4, image 2](images/page-04-capture-02.png)
-![Capture de la page 4, image 3](images/page-04-capture-03.png)
+![Capture d’écran](images/page-04-capture-01.png)
+![Capture d’écran](images/page-04-capture-02.png)
+![Capture d’écran](images/page-04-capture-03.png)
 
 3. Configuration des clés SSH
 
@@ -94,9 +94,9 @@ serveur, on envoie la clé publique dans le répertoire personnel de l'utilisate
 id_rsa.pub mame-sadio@192.168.64.2:/home/mame-sadio
 
 
-![Capture de la page 5, image 1](images/page-05-capture-01.png)
-![Capture de la page 5, image 2](images/page-05-capture-02.png)
-![Capture de la page 5, image 3](images/page-05-capture-03.png)
+![Capture d’écran](images/page-05-capture-01.png)
+![Capture d’écran](images/page-05-capture-02.png)
+![Capture d’écran](images/page-05-capture-03.png)
 
 3.5 Vérification sur le client
 
@@ -110,8 +110,8 @@ Depuis le serveur, on se connecte au client : aucun mot de passe n'est demandé,
 se fait par la paire de clés.
 
 
-![Capture de la page 6, image 1](images/page-06-capture-01.png)
-![Capture de la page 6, image 2](images/page-06-capture-02.png)
+![Capture d’écran](images/page-06-capture-01.png)
+![Capture d’écran](images/page-06-capture-02.png)
 
 4. Tunnel SSH en ligne de commande
 
@@ -125,9 +125,9 @@ Sur le serveur, on installe Apache et MariaDB, puis on crée une base de test �
 une table etudiants :
 
 
-![Capture de la page 7, image 1](images/page-07-capture-01.png)
-![Capture de la page 7, image 2](images/page-07-capture-02.png)
-![Capture de la page 7, image 3](images/page-07-capture-03.png)
+![Capture d’écran](images/page-07-capture-01.png)
+![Capture d’écran](images/page-07-capture-02.png)
+![Capture d’écran](images/page-07-capture-03.png)
 
 4.2 Tunnel vers le serveur Web
 
@@ -149,9 +149,9 @@ On procède de la même façon pour MariaDB, en redirigeant le port local 3307 v
 du serveur (-f : passe en arrière-plan, -N : n'exécute aucune commande, uniquement le tunnel) :
 
 
-![Capture de la page 8, image 1](images/page-08-capture-01.png)
-![Capture de la page 8, image 2](images/page-08-capture-02.png)
-![Capture de la page 8, image 3](images/page-08-capture-03.png)
+![Capture d’écran](images/page-08-capture-01.png)
+![Capture d’écran](images/page-08-capture-02.png)
+![Capture d’écran](images/page-08-capture-03.png)
 
 ssh -fN -L 3307:127.0.0.1:3306 serveur@192.168.64.3
 mariadb -h 127.0.0.1 -P 3307 -u tpuser -p tp_ssh
@@ -172,8 +172,8 @@ sécurisée les protocoles HTTP et MySQL par un seul port autorisé, y compris v
 services qui ne sont pas exposés sur le réseau
 
 
-![Capture de la page 9, image 1](images/page-09-capture-01.png)
-![Capture de la page 9, image 2](images/page-09-capture-02.png)
+![Capture d’écran](images/page-09-capture-01.png)
+![Capture d’écran](images/page-09-capture-02.png)
 
 Configuration et utilisation de Remote Desktop Protocol
 (RDP)
@@ -221,7 +221,7 @@ L’authentification au niveau du réseau (NLA) a été maintenue afin d’exige
 l’utilisateur avant l’établissement de la session distante.
 
 
-![Capture de la page 11, image 1](images/page-11-capture-01.jpg)
+![Capture d’écran](images/page-11-capture-01.jpg)
 
 L’identification de la machine serveur et de son adresse IP permet au client de localiser le
 serveur RDP sur le réseau.
@@ -232,8 +232,8 @@ Le compte rdpadmin dispose déjà des droits nécessaires pour accéder au Burea
 n’est donc pas nécessaire de l’ajouter manuellement à la liste des utilisateurs autorisés.
 
 
-![Capture de la page 12, image 1](images/page-12-capture-01.jpg)
-![Capture de la page 12, image 2](images/page-12-capture-02.jpg)
+![Capture d’écran](images/page-12-capture-01.jpg)
+![Capture d’écran](images/page-12-capture-02.jpg)
 
 Étape 4 : Vérification des paramètres du pare-feu
 
@@ -247,8 +247,8 @@ Le service TermService, responsable des services Bureau à distance, est en cour
 serveur est également en écoute sur le port TCP 3389, en attente de connexions entrantes.
 
 
-![Capture de la page 13, image 1](images/page-13-capture-01.jpg)
-![Capture de la page 13, image 2](images/page-13-capture-02.jpg)
+![Capture d’écran](images/page-13-capture-01.jpg)
+![Capture d’écran](images/page-13-capture-02.jpg)
 
 Partie 2 : Connexion au serveur RDP depuis un client Windows
 
@@ -260,8 +260,8 @@ Les deux machines ont été configurées en mode réseau partagé. L’adresse M
 cliente a été modifiée afin d’éviter les conflits liés au clonage.
 
 
-![Capture de la page 14, image 1](images/page-14-capture-01.jpg)
-![Capture de la page 14, image 2](images/page-14-capture-02.jpg)
+![Capture d’écran](images/page-14-capture-01.jpg)
+![Capture d’écran](images/page-14-capture-02.jpg)
 
 Configuration réseau des machines
 Les adresses IPv4 obtenues sont les suivantes :
@@ -271,9 +271,9 @@ Les adresses IPv4 obtenues sont les suivantes :
 La machine cliente a été renommée RDP-CLIENT afin de la distinguer du serveur.
 
 
-![Capture de la page 15, image 1](images/page-15-capture-01.jpg)
-![Capture de la page 15, image 2](images/page-15-capture-02.jpg)
-![Capture de la page 15, image 3](images/page-15-capture-03.jpg)
+![Capture d’écran](images/page-15-capture-01.jpg)
+![Capture d’écran](images/page-15-capture-02.jpg)
+![Capture d’écran](images/page-15-capture-03.jpg)
 
 Vérification de la connectivité réseau
 Le test ICMP n’a reçu aucune réponse. Cependant, le test de connectivité TCP confirme que le
@@ -289,7 +289,7 @@ Nous avons renseigné l’adresse IP du serveur (192.168.64.6) ainsi que les ide
 local rdpadmin.
 
 
-![Capture de la page 16, image 1](images/page-16-capture-01.jpg)
+![Capture d’écran](images/page-16-capture-01.jpg)
 
 Problème d’authentification rencontré
 Lors des premières tentatives, un problème d’authentification a été rencontré malgré
@@ -304,7 +304,7 @@ La vérification des SID a ensuite confirmé que les deux machines possédaient 
 distincts.
 
 
-![Capture de la page 17, image 1](images/page-17-capture-01.jpg)
+![Capture d’écran](images/page-17-capture-01.jpg)
 
 Certificat du serveur
 Lors de la nouvelle tentative de connexion, Windows a présenté un avertissement relatif au
@@ -326,7 +326,7 @@ La connexion au serveur Windows depuis la machine cliente Windows a été établ
 après la généralisation du système client.
 
 
-![Capture de la page 18, image 1](images/page-18-capture-01.jpg)
+![Capture d’écran](images/page-18-capture-01.jpg)
 
 Vérification de la session distante
 La vérification du nom de la machine, du compte utilisateur et de l’adresse IP confirme que nous
@@ -337,8 +337,8 @@ Afin de vérifier la prise de contrôle effective du serveur, nous avons ouvert 
 la session distante et créé un fichier nommé test_rdp.txt.
 
 
-![Capture de la page 19, image 1](images/page-19-capture-01.jpg)
-![Capture de la page 19, image 2](images/page-19-capture-02.jpg)
+![Capture d’écran](images/page-19-capture-01.jpg)
+![Capture d’écran](images/page-19-capture-02.jpg)
 
 Vérification des modifications côté serveur
 Après déconnexion du client RDP, nous avons accédé directement à la machine virtuelle RDP-
@@ -348,8 +348,8 @@ Le fichier a bien été enregistré sur le serveur, ce qui confirme le bon fonct
 connexion RDP entre les deux machines Windows.
 
 
-![Capture de la page 20, image 1](images/page-20-capture-01.jpg)
-![Capture de la page 20, image 2](images/page-20-capture-02.jpg)
+![Capture d’écran](images/page-20-capture-01.jpg)
+![Capture d’écran](images/page-20-capture-02.jpg)
 
 Partie 3 : Connexion au serveur RDP depuis un client Linux
 Étape 1 : Installation d’un client RDP
@@ -373,8 +373,8 @@ accessible depuis Ubuntu. L’absence de réponse au ping ne constitue donc pas 
 connexion RDP.
 
 
-![Capture de la page 21, image 1](images/page-21-capture-01.jpg)
-![Capture de la page 21, image 2](images/page-21-capture-02.jpg)
+![Capture d’écran](images/page-21-capture-01.jpg)
+![Capture d’écran](images/page-21-capture-02.jpg)
 
 Configuration du profil de connexion
 Un profil de connexion nommé RDP-SERVER a été créé dans Remmina avec les paramètres
@@ -388,8 +388,8 @@ Dans le cadre de notre environnement de test, le certificat a été accepté afi
 connexion.
 
 
-![Capture de la page 22, image 1](images/page-22-capture-01.jpg)
-![Capture de la page 22, image 2](images/page-22-capture-02.jpg)
+![Capture d’écran](images/page-22-capture-01.jpg)
+![Capture d’écran](images/page-22-capture-02.jpg)
 
 Étape 3 : Test de la connexion
 
@@ -403,8 +403,8 @@ La présence d’une session rdp-tcp#0 à l’état actif, associée au compte r
 l’utilisateur est connecté au serveur par l’intermédiaire du protocole RDP.
 
 
-![Capture de la page 23, image 1](images/page-23-capture-01.jpg)
-![Capture de la page 23, image 2](images/page-23-capture-02.jpg)
+![Capture d’écran](images/page-23-capture-01.jpg)
+![Capture d’écran](images/page-23-capture-02.jpg)
 
 Analyse de la connexion côté serveur
 L’état ESTABLISHED confirme l’existence d’une connexion TCP active entre le serveur
@@ -422,9 +422,9 @@ Après la fermeture de la connexion depuis Remmina, aucune connexion TCP active 
 La déconnexion met fin à la communication réseau sans nécessiter l’arrêt du serveur Windows.
 
 
-![Capture de la page 24, image 1](images/page-24-capture-01.jpg)
-![Capture de la page 24, image 2](images/page-24-capture-02.jpg)
-![Capture de la page 24, image 3](images/page-24-capture-03.jpg)
+![Capture d’écran](images/page-24-capture-01.jpg)
+![Capture d’écran](images/page-24-capture-02.jpg)
+![Capture d’écran](images/page-24-capture-03.jpg)
 
 Reconnexion au serveur
 Une nouvelle connexion depuis Remmina permet de retrouver la session précédemment ouverte.
@@ -446,7 +446,7 @@ L’installation de l’Oracle VirtualBox Extension Pack permet de disposer des 
 nécessaires à l’utilisation du serveur d’affichage distant VRDE.
 
 
-![Capture de la page 25, image 1](images/page-25-capture-01.jpg)
+![Capture d’écran](images/page-25-capture-01.jpg)
 
 Une nouvelle machine virtuelle nommée VRDE-SERVER a été créée sous VirtualBox à partir
 d’une image ISO d’Ubuntu 25.10 ARM64. La machine cliente Windows RDP-CLIENT,
@@ -460,12 +460,13 @@ Les paramètres utilisés sont les suivants :
 ● Méthode d’authentification : Null.
 
 
-![Capture de la page 26, image 1](images/page-26-capture-01.jpg)
-![Capture de la page 26, image 2](images/page-26-capture-02.jpg)
+![Capture d’écran](images/page-26-capture-01.jpg)
+![Capture d’écran](images/page-26-capture-02.jpg)
 
-La méthode d’authentification Null permet d’établir une connexion sans fournir d’identifiants.
-Cette configuration est utilisée uniquement dans le cadre de notre environnement de test et n’est
-pas recommandée en production.
+La méthode d’authentification Null n’exige aucun identifiant : toute machine pouvant joindre
+192.168.64.1:3389 peut ouvrir la console. Cette configuration a servi uniquement à la démonstration
+dans un réseau de TP isolé. Pour un usage réel, activer une méthode d’authentification et limiter
+l’accès au port 3389 aux seuls clients autorisés.
 Après validation des paramètres, nous avons démarré la machine virtuelle.
 
 Identification de l’adresse IP de la machine physique
@@ -474,8 +475,8 @@ l’adresse IP de la machine physique et non de celle du système invité.
 L’adresse IP utilisée pour accéder au Mac depuis la machine cliente Windows est 192.168.64.1.
 
 
-![Capture de la page 27, image 1](images/page-27-capture-01.jpg)
-![Capture de la page 27, image 2](images/page-27-capture-02.jpg)
+![Capture d’écran](images/page-27-capture-01.jpg)
+![Capture d’écran](images/page-27-capture-02.jpg)
 
 Vérification du fonctionnement du serveur VRDE
 Nous avons vérifié que le serveur d’affichage distant est actif et en écoute sur le port TCP 3389.
@@ -486,9 +487,9 @@ Le résultat TcpTestSucceeded: True confirme que le serveur VRDE est accessible 
 machine cliente.
 
 
-![Capture de la page 28, image 1](images/page-28-capture-01.jpg)
-![Capture de la page 28, image 2](images/page-28-capture-02.jpg)
-![Capture de la page 28, image 3](images/page-28-capture-03.jpg)
+![Capture d’écran](images/page-28-capture-01.jpg)
+![Capture d’écran](images/page-28-capture-02.jpg)
+![Capture d’écran](images/page-28-capture-03.jpg)
 
 Connexion depuis un client Windows
 Sur la machine cliente RDP-CLIENT, nous avons lancé l’application Connexion Bureau à
@@ -500,8 +501,8 @@ certificat de sécurité du serveur. Dans le cadre de notre environnement de tes
 accepté ce certificat afin de poursuivre la connexion.
 
 
-![Capture de la page 29, image 1](images/page-29-capture-01.jpg)
-![Capture de la page 29, image 2](images/page-29-capture-02.jpg)
+![Capture d’écran](images/page-29-capture-01.jpg)
+![Capture d’écran](images/page-29-capture-02.jpg)
 
 La connexion distante a été établie avec succès. L’interface graphique de la machine virtuelle
 Ubuntu hébergée sous VirtualBox est désormais accessible depuis la machine Windows hébergée
@@ -520,7 +521,7 @@ depuis le client RDP Windows.
 La langue française a été sélectionnée directement depuis la session distante.
 
 
-![Capture de la page 30, image 1](images/page-30-capture-01.jpg)
+![Capture d’écran](images/page-30-capture-01.jpg)
 
 Vérification des modifications côté VirtualBox
 En accédant directement à la console de la machine virtuelle VRDE-SERVER depuis
@@ -528,8 +529,8 @@ VirtualBox, nous avons constaté que la modification effectuée à distance éta
 sur celle-ci.
 
 
-![Capture de la page 31, image 1](images/page-31-capture-01.jpg)
-![Capture de la page 31, image 2](images/page-31-capture-02.jpg)
+![Capture d’écran](images/page-31-capture-01.jpg)
+![Capture d’écran](images/page-31-capture-02.jpg)
 
 Cette manipulation confirme le bon fonctionnement du serveur VRDE et la prise de contrôle
 effective de la machine virtuelle à distance.
@@ -573,7 +574,7 @@ Connectons-nous à la machine serveur et mettons la à jour.
 Installons TigerVNC:
 
 
-![Capture de la page 33, image 1](images/page-33-capture-01.png)
+![Capture d’écran](images/page-33-capture-01.png)
 
 3. Configuration de l’Environnement de Bureau :
 Installons l'environnement de bureau
@@ -589,10 +590,10 @@ Arrêtons le serveur VNC pour configurer les fichiers de démarrage
 6. Personnaliser le Fichier de Configuration :
 
 
-![Capture de la page 34, image 1](images/page-34-capture-01.png)
-![Capture de la page 34, image 2](images/page-34-capture-02.png)
-![Capture de la page 34, image 3](images/page-34-capture-03.png)
-![Capture de la page 34, image 4](images/page-34-capture-04.png)
+![Capture d’écran](images/page-34-capture-01.png)
+![Capture d’écran](images/page-34-capture-02.png)
+![Capture d’écran](images/page-34-capture-03.png)
+![Capture d’écran](images/page-34-capture-04.png)
 
 Éditons le fichier de configuration du VNC pour spécifier l’environnement de bureau:
 
@@ -610,9 +611,9 @@ piloté le bureau XFCE à distance.
 Téléchargons un client VNC sur la machine cliente. Les clients populaires
 
 
-![Capture de la page 35, image 1](images/page-35-capture-01.png)
-![Capture de la page 35, image 2](images/page-35-capture-02.png)
-![Capture de la page 35, image 3](images/page-35-capture-03.png)
+![Capture d’écran](images/page-35-capture-01.png)
+![Capture d’écran](images/page-35-capture-02.png)
+![Capture d’écran](images/page-35-capture-03.png)
 
 incluent RealVNC Viewer, TigerVNC Viewer, ou Remmina pour Linux.
 
@@ -624,9 +625,9 @@ Une fois connecté, nous voyons que l'environnement de bureau du serveur appara�
 écran.
 
 
-![Capture de la page 36, image 1](images/page-36-capture-01.png)
-![Capture de la page 36, image 2](images/page-36-capture-02.png)
-![Capture de la page 36, image 3](images/page-36-capture-03.png)
+![Capture d’écran](images/page-36-capture-01.png)
+![Capture d’écran](images/page-36-capture-02.png)
+![Capture d’écran](images/page-36-capture-03.png)
 
 Testons maintenant les interactions, comme l'ouverture de fichiers, l'accès aux paramètres,
 ou le lancement d’applications pour vous assurer que le VNC fonctionne correctement
@@ -643,8 +644,8 @@ sur le mac: La capture montre trois résultats:
 - La connexion VNC passe par ce port local
 
 
-![Capture de la page 37, image 1](images/page-37-capture-01.png)
-![Capture de la page 37, image 2](images/page-37-capture-02.png)
+![Capture d’écran](images/page-37-capture-01.png)
+![Capture d’écran](images/page-37-capture-02.png)
 
 Cette commande crée un tunnel sécurisé entre le port 5901 du client et le serveur, en chiffrant le
 trafic VNC.
@@ -657,9 +658,9 @@ Journaux SSH : chaque ouverture de tunnel apparaît comme une connexion SSH auth
 clé depuis 192.168.64.1.
 
 
-![Capture de la page 38, image 1](images/page-38-capture-01.png)
-![Capture de la page 38, image 2](images/page-38-capture-02.png)
-![Capture de la page 38, image 3](images/page-38-capture-03.png)
+![Capture d’écran](images/page-38-capture-01.png)
+![Capture d’écran](images/page-38-capture-02.png)
+![Capture d’écran](images/page-38-capture-03.png)
 
 Sur le port 22 pendant la connexion via le tunnel : les données sont illisibles et grep -c RFB
 renvoie 0:
@@ -682,7 +683,7 @@ Une machine Linux qui servira de serveur VNC avec un environnement de bureau ins
 Accès administrateur à la machine serveur.
 
 
-![Capture de la page 39, image 1](images/page-39-capture-01.png)
+![Capture d’écran](images/page-39-capture-01.png)
 
 noVNC et un serveur VNC (par exemple, TigerVNC) installés sur le serveur.
 
@@ -696,8 +697,8 @@ VNC est deja presente
 Clonons le dépôt noVNC depuis GitHub dans un répertoire
 
 
-![Capture de la page 40, image 1](images/page-40-capture-01.png)
-![Capture de la page 40, image 2](images/page-40-capture-02.png)
+![Capture d’écran](images/page-40-capture-01.png)
+![Capture d’écran](images/page-40-capture-02.png)
 
 4. Installation de Websockify
 La commande du sujet échoue sur Ubuntu 26.10. Pour l’installation de websockify:
@@ -711,8 +712,8 @@ Donc installons le paquet de la distributions
 Le fichier ~/.vnc/xstartup est celui de la Partie 1 (avec exec startxfce4), déjà exécutable :
 
 
-![Capture de la page 41, image 1](images/page-41-capture-01.png)
-![Capture de la page 41, image 2](images/page-41-capture-02.png)
+![Capture d’écran](images/page-41-capture-01.png)
+![Capture d’écran](images/page-41-capture-02.png)
 
 3. Redémarrer la session VNC
 Redémarrons le serveur VNC pour appliquer les modifications.
@@ -720,31 +721,41 @@ Redémarrons le serveur VNC pour appliquer les modifications.
 Étape 3 : Lancer noVNC et Configurer le Service Web
 
 1. Lancer Websockify pour le Tunneling
-Websockify est nécessaire pour établir la connexion entre le serveur VNC et le navigateur. Le
-proxy utilise le websockify installé (/usr/bin/websockify), écoute sur le port 6080 et redirige vers
-localhost:5901
+Websockify relie le navigateur au serveur VNC. Les captures ci-dessous montrent le premier
+lancement : le proxy écoute alors sur 0.0.0.0:6080. Cette adresse rend le service accessible depuis
+le réseau et la page HTTP n’est pas chiffrée. Il s’agit d’un test initial, pas de la configuration
+sécurisée à conserver.
 
+![Capture d’écran](images/page-42-capture-01.png)
+![Capture d’écran](images/page-42-capture-02.png)
+![Capture d’écran](images/page-42-capture-03.png)
 
-![Capture de la page 42, image 1](images/page-42-capture-01.png)
-![Capture de la page 42, image 2](images/page-42-capture-02.png)
-![Capture de la page 42, image 3](images/page-42-capture-03.png)
+Pour limiter le service au serveur, arrêter le proxy initial avec `Ctrl+C`, puis le relancer en écoute locale :
 
-ss -tlnp confirme : websockify sur 0.0.0.0:6080, Xtigervnc sur 127.0.0.1:5901
+```bash
+websockify --web=/opt/noVNC 127.0.0.1:6080 127.0.0.1:5901
+```
 
-2. Accéder à noVNC via le Navigateur
-Une fois noVNC lancé la page noVNC s'affiche. Via http://192.168.64.3:6080/vnc.html
+La vérification avec `ss -tlnp` doit alors montrer websockify sur 127.0.0.1:6080 et Xtigervnc
+sur 127.0.0.1:5901.
 
-Après avoir appuyer sur « Connect », noVNC demande le mot de passe VNC :
+2. Vérifier l’accès Web
+L’accès direct à http://192.168.64.3:6080/vnc.html correspond au test initial, avant la restriction
+à localhost. Après la restriction, ouvrir noVNC au moyen du tunnel SSH décrit ci-dessous.
 
 Étape 4 : Sécuriser la Connexion avec un Tunnel SSH (Optionnel)
 
-Pour sécuriser la connexion nous devons creer un tunnel SSH entre le client et le serveur.
-1. Sur la machine cliente
+Le tunnel chiffre le trajet entre le client et le serveur. Sur la machine cliente, exécuter :
 
+```bash
+ssh -N -L 6080:127.0.0.1:6080 serveur@192.168.64.3
+```
 
-![Capture de la page 43, image 1](images/page-43-capture-01.png)
-![Capture de la page 43, image 2](images/page-43-capture-02.png)
-![Capture de la page 43, image 3](images/page-43-capture-03.png)
+Laisser cette commande ouverte, puis utiliser `http://localhost:6080/vnc.html` dans le navigateur.
+
+![Capture d’écran](images/page-43-capture-01.png)
+![Capture d’écran](images/page-43-capture-02.png)
+![Capture d’écran](images/page-43-capture-03.png)
 
 2. Accédons à noVNC via un navigateur en utilisant l’adresse suivante :
 http://localhost:6080/vnc.html. Après le mot de passe le bureau XFCE s'affiche dans le
@@ -755,9 +766,9 @@ navigateur à travers le tunnel chiffré :
 1. Verification
 
 
-![Capture de la page 44, image 1](images/page-44-capture-01.png)
-![Capture de la page 44, image 2](images/page-44-capture-02.png)
-![Capture de la page 44, image 3](images/page-44-capture-03.png)
+![Capture d’écran](images/page-44-capture-01.png)
+![Capture d’écran](images/page-44-capture-02.png)
+![Capture d’écran](images/page-44-capture-03.png)
 
 Vérification côté serveur : la chaîne complète est visible avec ss. sshd-session (le tunnel) se
 connecte à websockify sur le port 6080 (pid 8857). Ce même websockify est connecté à
@@ -770,5 +781,5 @@ clair sur le port 5901. Avec le tunnel SSH, plus rien n'est lisible sur le port 
 VNC n'arrive plus que de 127.0.0.1 par sshd.
 
 
-![Capture de la page 45, image 1](images/page-45-capture-01.png)
-![Capture de la page 45, image 2](images/page-45-capture-02.png)
+![Capture d’écran](images/page-45-capture-01.png)
+![Capture d’écran](images/page-45-capture-02.png)
